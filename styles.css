@@ -1,0 +1,278 @@
+:root {
+  --bg: #0b1e3f;
+  --card: #142b52;
+  --text: #f0f0f0;
+  --muted: #a9c6ea;
+  --accent: #00bfff;
+  --hover-accent: #ffcc00;
+  --radius: 16px;
+  --shadow: rgba(0, 0, 0, 0.4);
+  --transition: 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+
+h1, h3, h4 {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 2.2em;
+  border-bottom: 2px solid var(--text);
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+h3, h4 {
+  font-size: 1.6em;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+h3::after, h4::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background-color: var(--accent);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+
+section {
+  background-color: var(--card);
+  border-left: 6px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition), border-left-color var(--transition);
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 191, 255, 0.4);
+  border-left-color: var(--hover-accent);
+}
+
+
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+  transition: transform 0.2s ease-in-out;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+table {
+  margin: 0 auto 30px auto;
+  border-collapse: collapse;
+  width: 90%;
+  background-color: #1c2e5a;
+  color: var(--text);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ffffff;
+  text-align: center;
+}
+
+th {
+  background-color: #001e5f;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #243b63;
+}
+
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--hover-accent);
+}
+
+
+img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  max-width: 100%;
+  height: auto;
+}
+
+
+span, p {
+  display: block;
+  text-align: center;
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+
+ul li i {
+  margin-right: 10px;
+  color: var(--accent);
+  font-size: 1.2em;
+}
+
+
+ul li a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+ul li a:hover {
+  color: var(--hover-accent);
+}
+
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+  padding: 0;
+  list-style: none;
+}
+
+.grid-cards li,
+.grid-cards div {
+  background-color: #1c2e5a;
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: 0 4px 12px var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
+  font-size: 1rem;
+}
+
+.grid-cards li:hover,
+.grid-cards div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0, 191, 255, 0.4);
+}
+
+.grid-cards a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.grid-cards a:hover {
+  color: var(--hover-accent);
+}
+
+
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.mood-grid div {
+  background-color: #1c2e5a;
+  border-radius: var(--radius);
+  padding: 12px;
+  box-shadow: 0 4px 12px var(--shadow);
+  text-align: center;
+  transition: transform var(--transition);
+}
+
+.mood-grid div:hover {
+  transform: translateY(-5px);
+}
+
+.mood-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+
+#contacts ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+#contacts li {
+  background-color: #1c2e5a;
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 12px var(--shadow);
+  transition: transform var(--transition);
+}
+
+#contacts li:hover {
+  transform: translateY(-5px);
+}
+
+#contacts i {
+  font-size: 1.4em;
+  color: var(--accent);
+  min-width: 24px;
+}
+
+
+#courses ul li {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  h3, h4 {
+    font-size: 1.4em;
+  }
+
+  table {
+    width: 100%;
+    font-size: 0.95em;
+  }
+}
